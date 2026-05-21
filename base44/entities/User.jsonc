@@ -1,0 +1,32 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "OWNER",
+        "ADMIN",
+        "INTERNAL",
+        "VENDOR"
+      ],
+      "default": "VENDOR"
+    },
+    "verified": {
+      "type": "boolean",
+      "default": false
+    },
+    "invited_by": {
+      "type": "string"
+    },
+    "company_name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    }
+  }
+}

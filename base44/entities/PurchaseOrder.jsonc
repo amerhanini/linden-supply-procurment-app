@@ -1,0 +1,53 @@
+{
+  "name": "PurchaseOrder",
+  "type": "object",
+  "properties": {
+    "quote_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "customer_email": {
+      "type": "string"
+    },
+    "signed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "deposit_paid_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "balance_due": {
+      "type": "number"
+    },
+    "total_amount": {
+      "type": "number"
+    },
+    "shipment_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "pending_signature",
+        "signed",
+        "deposit_paid",
+        "in_production",
+        "shipped",
+        "delivered",
+        "completed"
+      ],
+      "default": "draft"
+    }
+  },
+  "required": [
+    "quote_id",
+    "project_id"
+  ]
+}

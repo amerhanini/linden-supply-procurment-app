@@ -1,0 +1,89 @@
+{
+  "name": "RFQ",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "trade": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sent",
+        "closed",
+        "awarded"
+      ],
+      "default": "draft"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date"
+    },
+    "sent_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "custom_note": {
+      "type": "string"
+    },
+    "email_preview_html": {
+      "type": "string"
+    },
+    "follow_up_sent_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "takeoff_item_id": {
+            "type": "string"
+          },
+          "spec_text": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "uom": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "distribution_list": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "manufacturer_id": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "use_linden_network": {
+      "type": "boolean",
+      "default": true
+    },
+    "response_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "project_id",
+    "trade"
+  ]
+}

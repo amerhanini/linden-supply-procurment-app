@@ -1,0 +1,41 @@
+{
+  "name": "TariffLookup",
+  "type": "object",
+  "properties": {
+    "hts_code": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "mfn_rate": {
+      "type": "number"
+    },
+    "sec122_applicable": {
+      "type": "boolean",
+      "default": false
+    },
+    "sec232_applicable": {
+      "type": "boolean",
+      "default": false
+    },
+    "sec301_applicable": {
+      "type": "boolean",
+      "default": false
+    },
+    "adcvd_order": {
+      "type": "string"
+    },
+    "adcvd_rate": {
+      "type": "number",
+      "default": 0
+    },
+    "last_synced_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "hts_code"
+  ]
+}

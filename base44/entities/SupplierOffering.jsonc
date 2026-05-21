@@ -1,0 +1,78 @@
+{
+  "name": "SupplierOffering",
+  "type": "object",
+  "properties": {
+    "sku_id": {
+      "type": "string",
+      "description": "ref SKU"
+    },
+    "supplier_id": {
+      "type": "string",
+      "description": "ref Manufacturer/Supplier"
+    },
+    "supplier_name": {
+      "type": "string",
+      "description": "Denormalized supplier name"
+    },
+    "fob_price": {
+      "type": "number"
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "USD",
+        "EUR",
+        "CNY",
+        "TRY"
+      ],
+      "default": "USD"
+    },
+    "incoterm": {
+      "type": "string",
+      "enum": [
+        "FOB",
+        "EXW",
+        "CIF",
+        "DDP",
+        "DAP"
+      ],
+      "default": "FOB"
+    },
+    "origin_port": {
+      "type": "string"
+    },
+    "origin_country": {
+      "type": "string"
+    },
+    "moq": {
+      "type": "number"
+    },
+    "lead_time_days": {
+      "type": "number"
+    },
+    "cert_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of cert file URLs"
+    },
+    "last_quoted_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ACTIVE",
+        "ARCHIVED",
+        "BLACKLISTED"
+      ],
+      "default": "ACTIVE"
+    }
+  },
+  "required": [
+    "sku_id",
+    "supplier_name"
+  ]
+}

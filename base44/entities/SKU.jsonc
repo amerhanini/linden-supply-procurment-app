@@ -1,0 +1,121 @@
+{
+  "name": "SKU",
+  "type": "object",
+  "properties": {
+    "trade": {
+      "type": "string",
+      "enum": [
+        "Architecture",
+        "Structural",
+        "Plumbing",
+        "Electrical",
+        "Mechanical",
+        "Finishes",
+        "Doors",
+        "Glazing",
+        "Roofing",
+        "HVAC",
+        "Lighting",
+        "Insulation",
+        "Cladding",
+        "Steel",
+        "Windows",
+        "Kitchens",
+        "Flooring"
+      ]
+    },
+    "internal_code": {
+      "type": "string",
+      "description": "Unique internal code, required"
+    },
+    "description": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string",
+      "enum": [
+        "SF",
+        "EA",
+        "SET",
+        "TON",
+        "LF",
+        "CY",
+        "GAL",
+        "SYS",
+        "BF",
+        "BOX",
+        "PALLET"
+      ]
+    },
+    "required_certs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_origin_country": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "TIER_1",
+        "TIER_2",
+        "DO_NOT_IMPORT"
+      ],
+      "default": "TIER_2"
+    },
+    "estimated_savings_pct_low": {
+      "type": "number"
+    },
+    "estimated_savings_pct_high": {
+      "type": "number"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "URGENT",
+        "HIGH",
+        "MEDIUM",
+        "LOW"
+      ],
+      "default": "MEDIUM"
+    },
+    "key_risks": {
+      "type": "string"
+    },
+    "spec_doc_url": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Primary product image URL"
+    },
+    "photos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of image URLs"
+    },
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "created_by": {
+      "type": "string",
+      "description": "User email ref"
+    },
+    "updated_by": {
+      "type": "string",
+      "description": "User email ref"
+    }
+  },
+  "required": [
+    "internal_code",
+    "description"
+  ]
+}

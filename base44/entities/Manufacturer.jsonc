@@ -1,0 +1,55 @@
+{
+  "name": "Manufacturer",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "factory_address": {
+      "type": "string"
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "export_history_years": {
+      "type": "number"
+    },
+    "vetting_status": {
+      "type": "string",
+      "enum": [
+        "vetted",
+        "pending",
+        "blacklisted"
+      ],
+      "default": "pending"
+    },
+    "incoterms_supported": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "primary_contact": {
+      "type": "string"
+    },
+    "contact_email": {
+      "type": "string"
+    },
+    "trade_slugs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "name",
+    "country"
+  ]
+}

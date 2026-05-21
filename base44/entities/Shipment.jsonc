@@ -1,0 +1,43 @@
+{
+  "name": "Shipment",
+  "type": "object",
+  "properties": {
+    "po_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "container_number": {
+      "type": "string"
+    },
+    "etd": {
+      "type": "string",
+      "format": "date"
+    },
+    "eta_newark": {
+      "type": "string",
+      "format": "date"
+    },
+    "customs_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "cleared",
+        "held",
+        "released"
+      ],
+      "default": "pending"
+    },
+    "drayage_carrier": {
+      "type": "string"
+    },
+    "delivered_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "po_id"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "TakeoffItem",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "trade": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "spec_text": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": "number"
+    },
+    "uom": {
+      "type": "string"
+    },
+    "source_sheet": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ai_draft",
+        "human_verified",
+        "rejected"
+      ],
+      "default": "ai_draft"
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "procurement_status": {
+      "type": "string",
+      "enum": [
+        "not_started",
+        "rfq_pending",
+        "rfq_sent",
+        "bids_received",
+        "leveling_in_progress",
+        "awarded",
+        "po_issued",
+        "in_production",
+        "shipped",
+        "delivered"
+      ],
+      "default": "not_started"
+    }
+  },
+  "required": [
+    "project_id",
+    "trade"
+  ]
+}

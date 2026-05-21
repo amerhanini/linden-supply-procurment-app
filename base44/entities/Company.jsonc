@@ -1,0 +1,42 @@
+{
+  "name": "Company",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "dev",
+        "gc",
+        "sub",
+        "manufacturer",
+        "linden"
+      ],
+      "description": "Company type"
+    },
+    "address": {
+      "type": "string"
+    },
+    "ein": {
+      "type": "string",
+      "description": "Employer Identification Number"
+    },
+    "license_number": {
+      "type": "string"
+    },
+    "primary_user_email": {
+      "type": "string"
+    },
+    "kyc_verified": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "name",
+    "type"
+  ]
+}

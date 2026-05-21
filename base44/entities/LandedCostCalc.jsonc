@@ -1,0 +1,59 @@
+{
+  "name": "LandedCostCalc",
+  "type": "object",
+  "properties": {
+    "offering_id": {
+      "type": "string",
+      "description": "ref SupplierOffering"
+    },
+    "sku_id": {
+      "type": "string"
+    },
+    "destination_port": {
+      "type": "string",
+      "default": "Port Newark-Elizabeth"
+    },
+    "ocean_freight_per_unit": {
+      "type": "number"
+    },
+    "duty_pct": {
+      "type": "number"
+    },
+    "section_301_pct": {
+      "type": "number",
+      "default": 0
+    },
+    "section_232_pct": {
+      "type": "number",
+      "default": 0
+    },
+    "ad_cvd_pct": {
+      "type": "number",
+      "default": 0
+    },
+    "clearance_per_unit": {
+      "type": "number"
+    },
+    "drayage_per_unit": {
+      "type": "number"
+    },
+    "fob_price_snapshot": {
+      "type": "number",
+      "description": "FOB price at time of calculation"
+    },
+    "domestic_benchmark_price": {
+      "type": "number"
+    },
+    "landed_unit_cost": {
+      "type": "number",
+      "description": "Computed: fob + freight + duties + clearance + drayage"
+    },
+    "savings_vs_domestic_pct": {
+      "type": "number",
+      "description": "Computed: (1 - landed/benchmark)*100"
+    }
+  },
+  "required": [
+    "offering_id"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "trade_id": {
+      "type": "string"
+    },
+    "trade_slug": {
+      "type": "string",
+      "description": "e.g. steel, doors, windows, hvac"
+    },
+    "name": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "manufacturer_id": {
+      "type": "string"
+    },
+    "manufacturer_name": {
+      "type": "string"
+    },
+    "hts_code": {
+      "type": "string"
+    },
+    "country_of_origin": {
+      "type": "string"
+    },
+    "base_uom": {
+      "type": "string"
+    },
+    "cert_list": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "spec_sheet_url": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "short_description": {
+      "type": "string"
+    },
+    "base_price_usd": {
+      "type": "number",
+      "description": "FOB factory price in USD"
+    },
+    "moq": {
+      "type": "number",
+      "description": "Minimum order quantity"
+    },
+    "lead_time_days": {
+      "type": "number"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_published": {
+      "type": "boolean",
+      "default": false,
+      "description": "Only published products show in catalog"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "image_gallery": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of image URLs"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

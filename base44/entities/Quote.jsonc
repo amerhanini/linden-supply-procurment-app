@@ -1,0 +1,89 @@
+{
+  "name": "Quote",
+  "type": "object",
+  "properties": {
+    "rfq_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "supplier_id": {
+      "type": "string"
+    },
+    "supplier_name": {
+      "type": "string"
+    },
+    "trade": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "rfq_response",
+        "external_upload",
+        "manual"
+      ],
+      "default": "rfq_response"
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "unit_price": {
+            "type": "number"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "uom": {
+            "type": "string"
+          },
+          "moq": {
+            "type": "number"
+          },
+          "lead_time_days": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "total_fob": {
+      "type": "number"
+    },
+    "currency": {
+      "type": "string",
+      "default": "USD"
+    },
+    "certifications_attached": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "valid_until": {
+      "type": "string",
+      "format": "date"
+    },
+    "incoterm": {
+      "type": "string",
+      "enum": [
+        "FOB",
+        "EXW",
+        "DDP"
+      ],
+      "default": "FOB"
+    },
+    "country_of_origin": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "rfq_id",
+    "supplier_name"
+  ]
+}

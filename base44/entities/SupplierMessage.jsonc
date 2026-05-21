@@ -1,0 +1,32 @@
+{
+  "name": "SupplierMessage",
+  "type": "object",
+  "properties": {
+    "manufacturer_id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "rfq_invite",
+        "cert_request",
+        "follow_up",
+        "general"
+      ]
+    },
+    "draft_text": {
+      "type": "string"
+    },
+    "sent_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sent_by": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "manufacturer_id",
+    "type"
+  ]
+}

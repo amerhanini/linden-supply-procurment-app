@@ -1,0 +1,26 @@
+{
+  "name": "Trade",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "default_margin_pct": {
+      "type": "number",
+      "default": 12
+    }
+  },
+  "required": [
+    "name",
+    "slug"
+  ]
+}

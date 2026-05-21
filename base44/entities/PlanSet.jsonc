@@ -1,0 +1,36 @@
+{
+  "name": "PlanSet",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "file_url": {
+      "type": "string"
+    },
+    "version": {
+      "type": "number",
+      "default": 1
+    },
+    "sheets_count": {
+      "type": "number",
+      "default": 0
+    },
+    "parse_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "processing",
+        "completed",
+        "failed"
+      ],
+      "default": "pending"
+    },
+    "parse_confidence": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "project_id"
+  ]
+}

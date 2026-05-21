@@ -1,0 +1,50 @@
+{
+  "name": "AuditLog",
+  "type": "object",
+  "properties": {
+    "actor_id": {
+      "type": "string",
+      "description": "ref User id"
+    },
+    "actor_email": {
+      "type": "string",
+      "description": "Denormalized email snapshot"
+    },
+    "entity_type": {
+      "type": "string",
+      "description": "e.g. SKU, SupplierOffering, User"
+    },
+    "entity_id": {
+      "type": "string"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "CREATE",
+        "UPDATE",
+        "DELETE",
+        "PUBLISH",
+        "UNPUBLISH",
+        "LOGIN",
+        "LOGOUT"
+      ]
+    },
+    "before": {
+      "type": "string",
+      "description": "JSON snapshot before change"
+    },
+    "after": {
+      "type": "string",
+      "description": "JSON snapshot after change"
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp of action"
+    }
+  },
+  "required": [
+    "entity_type",
+    "action"
+  ]
+}

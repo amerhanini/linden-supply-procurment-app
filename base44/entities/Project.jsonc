@@ -1,0 +1,89 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "project_type": {
+      "type": "string",
+      "enum": [
+        "multifamily",
+        "commercial",
+        "sf",
+        "mixed"
+      ]
+    },
+    "gross_sf": {
+      "type": "number"
+    },
+    "story_count": {
+      "type": "number"
+    },
+    "target_completion": {
+      "type": "string",
+      "format": "date"
+    },
+    "owner_email": {
+      "type": "string"
+    },
+    "company_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "active",
+        "archived"
+      ],
+      "default": "draft"
+    },
+    "total_savings": {
+      "type": "number",
+      "default": 0
+    },
+    "total_linden": {
+      "type": "number",
+      "default": 0
+    },
+    "total_baseline": {
+      "type": "number",
+      "default": 0
+    },
+    "visibility": {
+      "type": "string",
+      "enum": [
+        "private",
+        "team",
+        "public"
+      ],
+      "default": "private",
+      "description": "Controls who can view this project"
+    },
+    "client_company": {
+      "type": "string",
+      "description": "Name of the client/owner company"
+    },
+    "port_of_entry": {
+      "type": "string",
+      "default": "Newark, NJ",
+      "description": "Primary destination port for shipments"
+    },
+    "procurement_completion_pct": {
+      "type": "number",
+      "default": 0,
+      "description": "Auto-calculated percentage of trades with delivered status"
+    },
+    "zoho_deal_id": {
+      "type": "string",
+      "description": "Linked Zoho CRM deal ID"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

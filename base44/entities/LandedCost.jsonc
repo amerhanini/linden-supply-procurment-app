@@ -1,0 +1,84 @@
+{
+  "name": "LandedCost",
+  "type": "object",
+  "properties": {
+    "quote_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "fob_total": {
+      "type": "number"
+    },
+    "freight_estimate": {
+      "type": "number"
+    },
+    "freight_source": {
+      "type": "string",
+      "default": "default"
+    },
+    "sec122_pct": {
+      "type": "number",
+      "default": 10
+    },
+    "sec232_pct": {
+      "type": "number",
+      "default": 0
+    },
+    "sec301_pct": {
+      "type": "number",
+      "default": 0
+    },
+    "adcvd_pct": {
+      "type": "number",
+      "default": 0
+    },
+    "customs_fee": {
+      "type": "number",
+      "default": 250
+    },
+    "drayage_to_destination": {
+      "type": "number",
+      "default": 850
+    },
+    "destination_port": {
+      "type": "string",
+      "default": "Newark, NJ"
+    },
+    "bond_pct": {
+      "type": "number",
+      "default": 0.5
+    },
+    "linden_margin_pct": {
+      "type": "number",
+      "default": 12
+    },
+    "total_landed": {
+      "type": "number"
+    },
+    "total_to_customer": {
+      "type": "number"
+    },
+    "tariff_breakdown": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "rate_pct": {
+            "type": "number"
+          },
+          "amount": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "quote_id"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "BidSheet",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "trade_breakdown": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "trade": {
+            "type": "string"
+          },
+          "linden_total": {
+            "type": "number"
+          },
+          "local_baseline_total": {
+            "type": "number"
+          },
+          "savings_amount": {
+            "type": "number"
+          },
+          "savings_pct": {
+            "type": "number"
+          },
+          "baseline_source": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "linden_total": {
+      "type": "number"
+    },
+    "local_baseline_total": {
+      "type": "number"
+    },
+    "savings_total": {
+      "type": "number"
+    },
+    "savings_pct": {
+      "type": "number"
+    },
+    "pdf_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "project_id"
+  ]
+}
